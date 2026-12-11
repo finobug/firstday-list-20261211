@@ -1,3 +1,5 @@
+"""First Day Advice entry: one line, written to /output/entry.txt."""
+
 import os
 import sys
 
